@@ -1,21 +1,19 @@
 # 🔥 News
-- *2026.01*: 🎉 Three Paper have been accepted at ICLR 2026, see you 🇧🇷～
-    * [IterResearch](https://arxiv.org/abs/2511.07327): A Markovian deep research framework enabling 2048+ interaction scaling with just 40K context length.
-    * [ReForm](https://arxiv.org/pdf/2510.24592): Reflective autoformalization with iterative semantic verification and self-correction
-- *2025.09*: 📝 [Tongyi DeepResearch](https://arxiv.org/abs/2510.24701) and [WebResearcher](https://arxiv.org/pdf/2509.13309) - Our technical report is now available! We present a complete pipeline for deep-research agents: from data synthesis (WebFrontier) to iterative paradigm (IterResearch) to test-time scaling. Individual papers on each component coming soon.
-- *2025.05*: 🎉 [Table-Critic](https://arxiv.org/pdf/2502.11799) is accepted at ACL 2025 (Main). It's my first paper as the corresponding author and guiding others to complete the work 😆😆😆. Thanks to all my collaborators!
-- *2025.05*: 🎉 [C-3PO](https://arxiv.org/abs/2502.06205) is accepted at ICML 2025. Thanks to my collaborators.
-- *2025.01*: 🎉 [ToolEVO](https://arxiv.org/abs/2410.06617) is accepted at ICLR 2025. Thanks to Zhong Zhang and Xin Cong for their guidance.
-- *2024.09*: 🎉 [AlphaMath](https://arxiv.org/abs/2405.03553) [![](https://img.shields.io/github/stars/MARIO-Math-Reasoning/Super_MARIO?style=social&label=Code+Stars)](https://github.com/MARIO-Math-Reasoning/Super_MARIO) and [DiReCT](https://arxiv.org/abs/2408.01933) are accepted at NeurIPS 2024. Thanks to my collaborators.
-- *2024.09*: 🎉 [SVPO](https://arxiv.org/abs/2406.10858) is accepted at EMNLP-Findings 2024 (Well, findings again 😢).
+- *2026.11*: 🚀 Released **[AutoMaster](https://arxiv.org/abs/2611.26510)** ([[Project]](https://aweai-team.github.io/AutoMaster/) · [[Code]](https://github.com/RUCAIBox/AutoMaster) · [[Models]](https://huggingface.co/collections/RUC-AIBOX/automaster)), an autonomous post-training framework (*Skill-FT*) that shapes teacher trajectories via natural-language skills and internalizes target behaviors into student weights without test-time prompts.
+- *2026.09*: 🎉 **[ScaleSWE](https://arxiv.org/abs/2602.09892)** (scaling 100,000 verified Dockerized SWE environments across 5,200 repositories) is accepted at **EMNLP 2026 (Findings)**.
+- *2026.03 – 2026.08*: 🛠️ Released our **Coding & Research Agent Series** built on [AweAgent](https://github.com/AweAI-Team/AweAgent): spanning realistic multi-setting SWE evaluation (**[BeyondSWE](https://arxiv.org/abs/2603.03194)**), autonomous ML engineering (**[AiScientist](https://arxiv.org/abs/2604.13018)**), 0-to-1 whole-repository synthesis (**[DeNovoSWE](https://arxiv.org/abs/2606.10728)**), and solver-calibrated terminal tasks (**[CalibForge](https://arxiv.org/abs/2608.06352)**).
+- *2026.01*: 🎉 Three papers accepted at **ICLR 2026**:
+    * **[IterResearch](https://arxiv.org/abs/2511.07327)**: A Markovian workspace-reconstruction framework enabling 2,048+ interaction scaling within a 40K context window.
+    * **[AgentFrontier](https://arxiv.org/abs/2510.24695)**: Expanding the capability frontier of LLM agents via difficulty-targeted data synthesis.
+    * **[ReForm](https://arxiv.org/abs/2510.24592)**: Reflective autoformalization with prospective bounded sequence optimization.
+- *2025.09*: 📝 Released **[Tongyi DeepResearch](https://arxiv.org/abs/2510.24701)** [![](https://img.shields.io/github/stars/Alibaba-NLP/DeepResearch?style=social&label=Stars)](https://github.com/Alibaba-NLP/DeepResearch) and **[WebResearcher](https://arxiv.org/abs/2509.13309)** — an end-to-end open-source deep-research agent pipeline spanning synthetic data, mid-training, strictly on-policy RL, and *IterResearch*-based Heavy mode.
+
 <details>
-<summary><b>📅 Earlier News</b></summary>
+<summary><b>📅 Earlier News (2024 – 2025)</b></summary>
 <ul>
-<li><em>2024.07</em>: 🎉 <a href="https://arxiv.org/abs/2311.08919">FCS-HGNN</a> on community search is accepted at CIKM 2024. See you in Boise, Idaho, USA.</li>
-<li><em>2024.05</em>: 🎉 <a href="https://arxiv.org/pdf/2401.13246">SEER</a> on structured reasoning is accepted at ACL 2024 Main. See you in Bangkok.</li>
-<li><em>2024.03</em>: I join Tongyi Lab, Alibaba Group <img src='../../images/tongyi_logo.png' style="width: 20px; height: 20px; vertical-align: middle;"> as a Research intern in Beijing!</li>
-<li><em>2023.10</em>: 🎉 <a href="https://aclanthology.org/2023.findings-emnlp.343/">MPrompt</a> on machine reading comprehension in PEFT is accepted at EMNLP-findings 2023.</li>
-<li><em>2023.08</em>: 🎉 <a href="https://dl.acm.org/doi/10.1145/3583780.3614804">CIE</a> on OOD problems of node classification is accepted at CIKM 2023.</li>
+<li><em>2025.05</em>: 🎉 <a href="https://arxiv.org/abs/2502.06205">C-3PO</a> is accepted at <b>ICML 2025</b>.</li>
+<li><em>2025.01</em>: 🎉 <a href="https://arxiv.org/abs/2410.06617">ToolEVO</a> is accepted at <b>ICLR 2025</b>.</li>
+<li><em>2024.09</em>: 🎉 <a href="https://arxiv.org/abs/2405.03553">AlphaMath Almost Zero</a> is accepted at <b>NeurIPS 2024</b>, and <a href="https://arxiv.org/abs/2406.10858">SVPO</a> is accepted at <b>EMNLP 2024 (Findings)</b>.</li>
+<li><em>2024.03</em>: Joined Tongyi Lab, Alibaba Group <img src='../../images/tongyi_logo.png' style="width: 18px; height: 18px; vertical-align: middle;"> as a Research Intern in Beijing.</li>
 </ul>
 </details>
-
